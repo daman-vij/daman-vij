@@ -1,6 +1,6 @@
 # Hi, I'm Daman 👋
 
-I edit videos and make YouTube content in Hindi and English. When an editing job gets repetitive, I turn it into a small tool and share it here.
+I'm an AI creator. I use AI to make videos, 2D and 3D animation, and the tools behind them, in Hindi and English. When a job gets repetitive, I build a small tool for it with AI and share it here.
 
 ### Projects
 
@@ -11,6 +11,8 @@ I edit videos and make YouTube content in Hindi and English. When an editing job
 
 ### What I work with
 
-Python · FFmpeg · Remotion · Blender · DaVinci Resolve
+**AI:** Claude Code · Codex · Whisper (speech to text) · AI voices · AI background removal
 
-I build these with AI coding assistants, and use the video tools in my own editing. Found a bug or have an idea? Open an issue on the project.
+**Video and code:** Python · FFmpeg · Remotion · Blender · DaVinci Resolve
+
+Found a bug or have an idea? Open an issue on the project.
